@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" role="img" aria-labelledby="hil-logo-title">
+  <title id="hil-logo-title">HIL</title>
+  <defs>
+    <linearGradient id="hil-bg" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1e293b"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="hil-bar-a" x1="0" y1="1" x2="0" y2="0">
+      <stop stop-color="#1d4ed8"/>
+      <stop offset="1" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="hil-bar-b" x1="0" y1="1" x2="0" y2="0">
+      <stop stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#60a5fa"/>
+    </linearGradient>
+    <linearGradient id="hil-bar-c" x1="0" y1="1" x2="0" y2="0">
+      <stop stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#93c5fd"/>
+    </linearGradient>
+  </defs>
+  <rect width="40" height="40" rx="10" fill="url(#hil-bg)" stroke="#334155" stroke-width="1"/>
+  <text
+    x="20"
+    y="13.5"
+    text-anchor="middle"
+    fill="#f8fafc"
+    font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif"
+    font-size="9.5"
+    font-weight="700"
+    letter-spacing="0.12em"
+  >HIL</text>
+  <rect x="8" y="26" width="5" height="7" rx="1.2" fill="url(#hil-bar-a)" opacity="0.9"/>
+  <rect x="15" y="22" width="5" height="11" rx="1.2" fill="url(#hil-bar-b)"/>
+  <rect x="22" y="18" width="5" height="15" rx="1.2" fill="url(#hil-bar-c)"/>
+  <path
+    d="M27 25.5 30.5 22 34 18.5"
+    stroke="#93c5fd"
+    stroke-width="1.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="34" cy="18.5" r="1.6" fill="#bfdbfe"/>
+  <path
+    d="M8 31.5h24"
+    stroke="#334155"
+    stroke-width="1"
+    stroke-linecap="round"
+  />
+</svg>
